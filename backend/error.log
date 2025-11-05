@@ -1,0 +1,28 @@
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-09T05:45:59.406Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-09T06:28:28.458Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-09T06:43:20.116Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-09T06:52:59.341Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-09T06:57:24.579Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-12T09:35:38.235Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-12T10:43:03.699Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-12T10:44:56.595Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-12T10:51:51.286Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-12T16:10:34.662Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-12T16:11:18.591Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-12T16:25:28.677Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T04:44:57.551Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T04:45:52.988Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T04:46:36.264Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T04:47:49.848Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T04:49:00.642Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T04:52:57.699Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T04:59:18.119Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T06:10:13.333Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T06:11:15.050Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-13T06:12:02.360Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-09-29T08:03:56.568Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-10-01T09:48:33.884Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-10-01T09:49:58.534Z"}
+{"code":"42501","details":null,"hint":null,"level":"error","message":"registration error new row violates row-level security policy for table \"users\"","timestamp":"2025-10-01T09:52:52.095Z"}
+{"level":"error","message":"login error:-  res.status(...).jons is not a function","stack":"TypeError: res.status(...).jons is not a function\n    at Login (/home/uddhv/Documents/nextjs/auth with nodejs and js/backend/controllers/authController.js:87:30)","timestamp":"2025-11-01T09:43:10.550Z"}
+{"level":"error","message":"login error:-  Date.now is not a constructor","stack":"TypeError: Date.now is not a constructor\n    at Login (/home/uddhv/Documents/nextjs/auth with nodejs and js/backend/controllers/authController.js:106:48)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2025-11-01T09:44:52.405Z"}
